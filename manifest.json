@@ -1,0 +1,22 @@
+{
+  "name": "Editor de Fotos IA Profesional",
+  "short_name": "Editor IA",
+  "description": "Una aplicación para mejorar fotos con IA, con estilos y peticiones personalizadas.",
+  "start_url": "/editor_fotos_ia.html",
+  "display": "standalone",
+  "background_color": "#1a202c",
+  "theme_color": "#2d3748",
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/4299e1/ffffff?text=IA",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://placehold.co/512x512/4299e1/ffffff?text=IA",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
